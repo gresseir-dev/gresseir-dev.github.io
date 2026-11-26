@@ -1,10 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CoreGuard — Нативный мониторинг оборудования и накопителей Windows</title>
-  <meta name="description" content="CoreGuard — лёгкий нативный агент мониторинга SMART, температур и сбоев Windows без зависимостей. Центральный хаб, автономные тревоги и проактивный контроль парка ПК Windows.">
+  <title>CoreGuard — Нативный мониторинг серверов, дисков и ПК Windows</title>
+  <meta name="description" content="Лёгкий нативный агент (Go + WinAPI) и центральный хаб для контроля SMART накопителей, температур, свободного места и сбоев парка ПК Windows без облачных зависимостей.">
+  <link rel="canonical" href="https://gresseir-dev.github.io/">
+
+  <!-- OpenGraph для красивого превью в Telegram, VK и соцсетях -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CoreGuard">
+  <meta property="og:title" content="CoreGuard — Нативный мониторинг парка ПК и серверов Windows">
+  <meta property="og:description" content="Контроль S.M.A.R.T., перегрева, автономные окна тревог и OTA-обновления агентов из единого веб-хаба.">
+  <meta property="og:url" content="https://gresseir-dev.github.io/">
   <style>
     :root {
       --bg-main: #090d16;
@@ -926,9 +934,6 @@
           <a href="https://github.com/gresseir-dev/CoreGuard" target="_blank" rel="noopener" class="btn btn-outline">
             💻 Репозиторий на GitHub (gresseir-dev)
           </a>
-          <button type="button" onclick="copyEmail()" class="btn btn-outline">
-            📋 Скопировать Email для связи
-          </button>
         </div>
       </div>
 
@@ -939,19 +944,5 @@
     </div>
   </footer>
 
-  <div id="copy-toast" class="copy-toast">Email скопирован в буфер обмена!</div>
-
-  <script>
-    function copyEmail() {
-      const email = "coreguard.support@gmail.com"; // Замените на ваш рабочий email
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(email);
-      }
-      const toast = document.getElementById("copy-toast");
-      toast.textContent = "Скопировано: " + email;
-      toast.classList.add("show");
-      setTimeout(() => toast.classList.remove("show"), 2600);
-    }
-  </script>
 </body>
 </html>
